@@ -10,11 +10,11 @@ The main objective of this project is to provide the solution for a non-profitab
 
 ## SPECIFICATIONS
 **Backend**   
-Platform for database: Oracle 8i  
+Platform for database: php Myadmin,Rails db console  
 database language: MySQL  
 **Frontend**    
-Platform: Sublime text editor   
-Language used: PHP   
+Framework: Ruby on Rails  
+Languages: Ruby, Html, Css, javascript   
 
 
 ## FUNCTIONALITIES
@@ -26,8 +26,7 @@ Language used: PHP
 
 
 ## RELEASE NOTES
-v1.0.0   
-Pre-beta version
+
 
 ##CHANGE LOG
 Initial release  
